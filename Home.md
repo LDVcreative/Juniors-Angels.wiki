@@ -15,5 +15,7 @@ That's not what this app is all about.
 Those exceptional HR-managers who wrote you back, gave you advice, and were on your side, even if there was no way they could have hired you.
 
 Write them down! 
+
 Mark them up! 
+
 And when they write to you in the future, respond the way they deserved, but multiply it by all the experience you've gained thanks to the support of such rare people.
